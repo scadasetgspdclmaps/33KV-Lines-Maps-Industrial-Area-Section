@@ -1,0 +1,1 @@
+var json_33KVVittalwadiIndustrialAreaSS_Double_Pole_Structure_8 = {"type":"FeatureCollection","name":"33KVVittalwadiIndustrialAreaSS_Double_Pole_Structure_8","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"fid":"1","Label":"DP"},"geometry":{"type":"Point","coordinates":[78.505215,17.403623]}}]}

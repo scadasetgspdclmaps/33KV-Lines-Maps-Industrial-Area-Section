@@ -1,0 +1,1 @@
+var json_33KVAmberpetDurgaNagarUG_Double_Pole_Structure_43 = {"type":"FeatureCollection","name":"33KVAmberpetDurgaNagarUG_Double_Pole_Structure_43","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[]}

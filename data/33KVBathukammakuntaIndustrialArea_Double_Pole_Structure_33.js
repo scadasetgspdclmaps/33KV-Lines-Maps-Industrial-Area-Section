@@ -1,0 +1,1 @@
+var json_33KVBathukammakuntaIndustrialArea_Double_Pole_Structure_33 = {"type":"FeatureCollection","name":"33KVBathukammakuntaIndustrialArea_Double_Pole_Structure_33","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"fid":"1","Label":"DP"},"geometry":{"type":"Point","coordinates":[78.510556,17.405326]}}]}

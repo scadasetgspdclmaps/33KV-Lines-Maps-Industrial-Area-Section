@@ -1,0 +1,1 @@
+var json_33KVVittalwadiIndustrialAreaSS_AB_Switch_7 = {"type":"FeatureCollection","name":"33KVVittalwadiIndustrialAreaSS_AB_Switch_7","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"fid":"1","Label":"AB"},"geometry":{"type":"Point","coordinates":[78.49881,17.399975]}}]}

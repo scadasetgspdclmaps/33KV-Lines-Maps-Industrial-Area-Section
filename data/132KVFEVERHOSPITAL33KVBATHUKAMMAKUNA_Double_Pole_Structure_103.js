@@ -1,0 +1,1 @@
+var json_132KVFEVERHOSPITAL33KVBATHUKAMMAKUNA_Double_Pole_Structure_103 = {"type":"FeatureCollection","name":"132KVFEVERHOSPITAL33KVBATHUKAMMAKUNA_Double_Pole_Structure_103","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[]}
